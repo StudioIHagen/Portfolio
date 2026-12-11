@@ -62,5 +62,14 @@ const portfolioProjects = [
     ariaLabel: "Open Cohabitat",
     visible: false,
     allProjectsVisible: true
+  },
+  {
+    title: "Floodlands",
+    href: "projects/Floodlands.html",
+    image: "assets/resource-placeholder.svg",
+    alt: "Floodlands",
+    ariaLabel: "Open Floodlands",
+    visible: false,
+    allProjectsVisible: true
   }
 ];
